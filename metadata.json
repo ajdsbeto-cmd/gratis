@@ -1,0 +1,5 @@
+{
+  "name": "Standalone Visual Page Editor",
+  "description": "A standalone, real-time visual page editor that runs from a single HTML file. Customize your landing page with a live preview, and when you're done, save or share your creation with a single click. No server or setup required.",
+  "requestFramePermissions": []
+}
